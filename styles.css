@@ -1,0 +1,126 @@
+/* Hero Section */
+.hero-gradient {
+    background: linear-gradient(135deg, #0055FF 0%, #0033AA 100%);
+}
+
+/* Button hover effects */
+.btn-primary {
+    @apply bg-[#ED9473] text-white font-semibold px-8 py-3 rounded-full transition-all duration-300;
+}
+
+.btn-primary:hover {
+    @apply bg-[#d97d5c] scale-105 shadow-lg shadow-[#ED9473]/30;
+}
+
+.btn-secondary {
+    @apply bg-white text-slate-700 font-medium px-8 py-3 rounded-full border border-slate-200 transition-all duration-300;
+}
+
+.btn-secondary:hover {
+    @apply bg-slate-50 border-slate-300;
+}
+
+.btn-coral {
+    @apply bg-[#ED9473] text-white font-semibold px-8 py-3 rounded-full transition-all duration-300;
+}
+
+.btn-coral:hover {
+    @apply bg-[#d97d5c] scale-105 shadow-lg shadow-[#ED9473]/30;
+}
+
+/* Card effects */
+.card-hover {
+    @apply transition-all duration-300;
+}
+
+.card-hover:hover {
+    @apply shadow-xl border-[#ED9473]/30 -translate-y-1;
+}
+
+/* Form input focus */
+.input-focus {
+    @apply transition-all duration-200;
+}
+
+.input-focus:focus {
+    @apply ring-2 ring-[#ED9473]/20 border-[#ED9473];
+}
+
+/* Agent card */
+.agent-card {
+    @apply relative overflow-hidden rounded-2xl bg-white shadow-lg transition-all duration-300;
+}
+
+.agent-card:hover {
+    @apply shadow-2xl -translate-y-2;
+}
+
+/* Service icon */
+.service-icon {
+    @apply w-14 h-14 rounded-xl bg-[#FCF2ED] flex items-center justify-center text-[#ED9473] transition-all duration-300;
+}
+
+.service-card:hover .service-icon {
+    @apply bg-[#ED9473] text-white scale-110;
+}
+
+/* Progress bar */
+.progress-step {
+    @apply w-3 h-3 rounded-full bg-slate-200 transition-all duration-300;
+}
+
+.progress-step.active {
+    @apply bg-[#ED9473] scale-125;
+}
+
+.progress-step.completed {
+    @apply bg-[#ED9473];
+}
+
+/* Form card */
+.estimation-card {
+    @apply bg-white rounded-2xl shadow-[0_8px_30px_rgba(0,0,0,0.12)] p-8;
+}
+
+/* Selection cards */
+.selection-card {
+    @apply p-4 rounded-xl border-2 border-slate-200 cursor-pointer transition-all duration-200 flex flex-col items-center gap-2;
+}
+
+.selection-card:hover {
+    @apply border-[#ED9473]/50 bg-[#FCF2ED]/50;
+}
+
+.selection-card.selected {
+    @apply border-[#ED9473] bg-[#FCF2ED];
+}
+
+/* Checkbox custom */
+.checkbox-custom {
+    @apply w-5 h-5 rounded border-2 border-slate-300 transition-all duration-200;
+}
+
+.checkbox-custom:checked {
+    @apply bg-[#0055FF] border-[#0055FF];
+}
+
+/* Hero background pattern */
+.hero-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Estimation result animation */
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.price-animation {
+    animation: countUp 0.5s ease-out forwards;
+}
